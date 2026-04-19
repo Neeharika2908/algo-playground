@@ -140,7 +140,7 @@ algo_playground/
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/algo-playground.git
+git clone https://github.com/Neeharika2908/algo-playground.git
 cd algo-playground
 npm install
 npm run dev
